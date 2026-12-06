@@ -16,6 +16,7 @@
   <a href="https://www.linkedin.com/in/bipin-s-c/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://x.com/blxxdblxxm"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
   <a href="https://www.instagram.com/blxxdblxxm"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://www.youtube.com/@bunty9_tech"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
   <a href="mailto:cbipin2000@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=Bunty9&style=for-the-badge&color=5b21b6&label=VIEWS" />
 </p>
@@ -26,7 +27,9 @@
 
 ```rust
 let bipin = Engineer {
-    now:      "Full-stack @ CureMeAbroad — CRM, patient portals, medical-tourism infra",
+    now:      "Open to work — AI / platform engineer · remote or Pune",
+    was:      "Full-stack platform @ CureMeAbroad (Apr–Nov 2026) — CRM, GCP, LLM agents",
+    cert:     "Adv. PG Certificate, AI Engineering on Cloud & AIOps — IIT Roorkee",
     shipping: ["TypeScript", "Next.js", "Node", "Postgres", "GCP / k8s"],
     crossing: ["Rust", "Ethereum", "the EVM", "alloy", "Stylus"],
     method:   "build it to understand it → write it down → ship the explainer",
@@ -36,7 +39,11 @@ let bipin = Engineer {
 
 ## ◆ What I'm doing right now
 
-**🏗️ Building production platforms.** Full-stack work at **[CureMeAbroad](https://curemeabroad.com)** on **Luxora** — a four-repo CRM + patient-portal + estimate-engine for medical tourism. Express 5 · Prisma · Postgres · Redis · BullMQ on the backend; Next.js (14→16) · React 19 · Tailwind v4 · shadcn on the front. Real-time Socket.io, RBAC, S3 document vaults, Zoho/WhatsApp/Slack integrations, and an auto-CD pipeline on GCP/GKE wired through Terraform + Cloud Build.
+**🔎 Open to work.** AI / platform engineering roles, remote or on-site in Pune — [LinkedIn](https://www.linkedin.com/in/bipin-s-c/) or [email](mailto:cbipin2000@gmail.com). Just finished the **Advanced PG Certificate in AI Engineering on Cloud and AIOps** from **IIT Roorkee**.
+
+**🏗️ Last: production platforms at [CureMeAbroad](https://curemeabroad.com) (Apr–Nov 2026).** 741 PRs across 18 repos in the first four months on a medical-tourism CRM: an 88-model Postgres schema behind 325 REST endpoints, a 48-route Next.js console, GKE + Terraform + Cloud Build CD, Claude tool-use agents and RAG over pgvector, and a franchise CRM launched in a second GCP region.
+
+**🛠️ Building in the open.** **[kiln](https://github.com/Bunty9/kiln)** — self-hosted CI that boots a fresh rootless KVM VM per job — plus a Rust reverse proxy, a storage engine, a job queue and a WASM runtime.
 
 **🦀 Going deep on Rust + Ethereum.** Reading **reth** and **revm**, building on **alloy**, and working toward Rust smart contracts on L2 with **Stylus**. Not dabbling — treating it like the next decade.
 
@@ -52,6 +59,9 @@ The clearest way I know to *actually* understand something is to build the thing
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
+| 🔥 **[kiln](https://github.com/Bunty9/kiln)** | Self-hosted CI: a fresh rootless KVM VM per GitHub Actions, GitLab CI or Gitea job, on hardware you own. 10 signed releases | `Rust` · `KVM` |
+| ⛴️ **[ferryman](https://github.com/Bunty9/ferryman)** | L7 reverse proxy on crates.io — lock-free circuit breakers, active health checks, hot reload, HTTP/2 + TLS | `Rust` |
+| 🗄️ **[driftdb](https://github.com/Bunty9/driftdb)** | LSM-tree storage engine on crates.io — WAL group commit at 93,800 writes/s, MVCC snapshots, 14 µs p99 reads | `Rust` |
 | 🧬 **[The EVM Book](https://github.com/Bunty9/evm-book)** | Interactive book teaching the EVM from first principles — 20 chapters, 5 visualizers, offline PWA · [live ↗](https://evm-book.vercel.app) | `React` · `TS` · `MDX` |
 | 📝 **[blog-rs](https://github.com/Bunty9/blog-rs)** | Self-hosted blog engine in Rust with interactive markdown shortcodes | `Rust` |
 | 🦀 **Rust × Ethereum OSS** | Contributing across `reth` · `alloy` · `stylus-sdk-rs` · `sp1` · `lighthouse` | `Rust` |
@@ -107,7 +117,8 @@ The clearest way I know to *actually* understand something is to build the thing
 <a href="https://dev.to/bunty9">Dev.to</a> &nbsp;·&nbsp;
 <a href="https://www.linkedin.com/in/bipin-s-c/">LinkedIn</a> &nbsp;·&nbsp;
 <a href="https://x.com/blxxdblxxm">X</a> &nbsp;·&nbsp;
-<a href="https://www.instagram.com/blxxdblxxm">Instagram</a></sub>
+<a href="https://www.instagram.com/blxxdblxxm">Instagram</a> &nbsp;·&nbsp;
+<a href="https://www.youtube.com/@bunty9_tech">YouTube</a></sub>
 
 <br/><br/>
 
